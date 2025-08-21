@@ -1,0 +1,62 @@
+.auth-container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-top: 1rem;
+  padding-bottom: 1rem;
+}
+
+.auth-card {
+  width: 100%;
+  padding: 2rem;
+  border-radius: 0.5rem;
+  border: 1px solid #e5e5e5;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 2rem;
+}
+
+.logo {
+  font-size: 40px;
+  color: #f8c537;
+}
+
+.title {
+  font-weight: 500;
+  margin: 0;
+}
+
+.subtitle {
+  color: rgba(0, 0, 0, 0.6);
+}
+
+.form-container {
+  padding: 1.5rem;
+  background-color: #fff9e6;
+  border-radius: 0.5rem;
+}
+
+.form-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+
+.form-field {
+  margin-bottom: 1rem;
+}
+
+.form-field.last {
+  margin-bottom: 1.5rem;
+}
+
+.link {
+  font-size: 14px;
+}
+

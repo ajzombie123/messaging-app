@@ -1,0 +1,19 @@
+version: '3.8'
+services:
+  app:
+    build: ./backend
+    env_file:
+      - .env
+    ports:
+      - "9900:9900"
+
+  frontend:
+    build:
+      context: ./frontend
+    ports:
+      - "3000:3000"
+    depends_on:
+      - app
+    environment:
+      - REACT_APP_BACKEND_URL=http://localhost:9900
+
